@@ -12,9 +12,9 @@ function showMyBag() {
   var roll = Math.random();
   var eventMessage;
 
-  if (roll < 0.6) {
+  if (roll < 0.1) {
     eventMessage = "😴 오늘은 가방에 아무 일도 일어나지 않았어요.";
-  } else if (roll < 0.8) {
+  } else if (roll < 0.6) {
     eventMessage = stealItem(myBag);
   } else {
     eventMessage = addItem(myBag);
@@ -25,7 +25,7 @@ function showMyBag() {
   if (total === 0) {
     myBag = generateRandomBag();
     eventMessage += "\n\n🏠 가방이 텅 비어서 다시 집에 다녀왔어요!";
-  } else if (total > 10) {
+  } else if (total > 5) {
     var donatedName = donateRandomItem(myBag);
     eventMessage += "\n\n🎁 " + donatedName + "을(를) 기부했어요!";
   }
@@ -37,7 +37,7 @@ function showMyBag() {
 
 function generateRandomBag() {
   var bag = [];
-  var total = Math.floor(Math.random() * 6) + 5; // 5 ~ 10개
+  var total = 4;
 
   for (var i = 0; i < total; i++) {
     addUnit(bag, randomItemName());
@@ -124,3 +124,5 @@ function loadBag() {
   var saved = localStorage.getItem("myBagState");
   return saved ? JSON.parse(saved) : null;
 }
+
+document.getElementById("bag-btn").addEventListener("click", showMyBag);

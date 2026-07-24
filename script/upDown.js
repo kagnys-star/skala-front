@@ -58,3 +58,5 @@ function getRecords() {
   var saved = localStorage.getItem("updownRecords");
   return saved ? JSON.parse(saved) : [];
 }
+
+document.getElementById("updown-btn").addEventListener("click", startGame);

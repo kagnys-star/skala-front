@@ -50,3 +50,5 @@ function checkGrade() {
     comment
   );
 }
+
+document.getElementById("grade-btn").addEventListener("click", checkGrade);

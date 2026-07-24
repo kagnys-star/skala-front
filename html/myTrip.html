@@ -24,14 +24,18 @@
 
     <div class="page-title">
         <h2>🌍 나의 여행 앨범</h2>
-        <audio controls autoplay loop>
-            <source src="../media/background_music.mp3" type="audio/mpeg">
-            Your browser does not support the audio element.
-        </audio>
+        <div class="audio-player">
+            <button id="play-btn" type="button" aria-label="재생/일시정지">▶️</button>
+            <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="1" aria-label="음량 조절">
+            <audio id="bg-music" loop>
+                <source src="../media/background_music.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
     </div>
 
 
-    <h3>🌏 나의 여행 사진</h3>
+    <h3>📸 나의 여행 사진</h3>
 
     <h4>🇻🇳 하노이</h4>
     <div class="photo-row">
@@ -83,5 +87,7 @@
         </video>
         <br>리장의 아름다운 음악 ✈️
     </p>
+
+    <script src="../script/audioPlayer.js"></script>
 </body>
 </html>

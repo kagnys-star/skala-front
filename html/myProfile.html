@@ -22,37 +22,64 @@
     </nav>
   </header>
 
-  <h2>👋 안녕하세요! 저를 소개합니다</h2>
-  <p>아래는 제가 좋아하는 것들과 올해의 계획, 그리고 저를 표현하는 단어들입니다.</p>
+  <h2 class="letter-title">👋 안녕하세요! 저를 소개합니다</h2>
 
-  <h3>🍽️ 내가 좋아하는 음식</h3>
-  <ul>
-    <li>닭갈비 🐔</li>
-    <li>햄버거 🍔</li>
-    <li>피자 🍕</li>
-  </ul>
+  <div class="profile-hero">
+    <figure class="profile-photo">
+      <img src="../media/profile.jpg" alt="강유성 프로필 사진">
+    </figure>
+    <div class="profile-hero-text">
+      <p class="catchphrase">“지피지기 백전불태”</p>
+      <p class="intro-text">아래는 제가 좋아하는 것들과 올해의 계획, 그리고 저를 표현하는 단어들입니다.</p>
+    </div>
+  </div>
 
-  <hr>
+  <div class="profile-grid">
+    <section class="profile-card">
+      <h3>🍽️ 내가 좋아하는 음식</h3>
+      <ul class="tag-list">
+        <li>닭갈비 🐔</li>
+        <li>햄버거 🍔</li>
+        <li>피자 🍕</li>
+      </ul>
+    </section>
 
-  <h3>📅 올해 할 일</h3>
-  <ol>
-    <li>루틴있는 하루 살기 ⏰</li>
-    <li>AI관련 논문 읽기 📄</li>
-    <li>자기개발책 읽기 📖</li>
-  </ol>
+    <section class="profile-card">
+      <h3>🧠 기술 스택</h3>
+      <ul class="tag-list">
+        <li>강화학습</li>
+        <li>파이썬</li>
+        <li>파이토치</li>
+        <li>텐서플로우</li>
+      </ul>
+    </section>
 
-  <hr>
+    <section class="profile-card">
+      <h3>📅 올해 할 일</h3>
+      <ol>
+        <li>루틴있는 하루 살기 ⏰</li>
+        <li>AI관련 논문 읽기 📄</li>
+        <li>자기개발책 읽기 📖</li>
+      </ol>
+    </section>
 
-  <h3>✨ 나를 설명하는 단어들</h3>
-  <dl>
-    <dt>🔍 호기심</dt>
-    <dd>새로운 기술이나 흥미로운 트랜드를 보면 원리가 궁금하고 활용하는 방법을 생각합니다.</dd>
-
-    <dt>🧘 평정심</dt>
-    <dd>어떤 일이 와도 당황하지 않고 침착하게 문제를 해결하려 노력합니다.</dd>
-
-    <dt>🐢 낡음</dt>
-    <dd>새로운 것을 잘 이해하는 데 오래걸립니다.</dd>
-  </dl>
+    <section class="profile-card">
+      <h3>✨ 나를 설명하는 단어들</h3>
+      <dl class="trait-list">
+        <div class="trait-item">
+          <dt>🔍 호기심</dt>
+          <dd>새로운 기술이나 흥미로운 트랜드를 보면 원리가 궁금하고 활용하는 방법을 생각합니다.</dd>
+        </div>
+        <div class="trait-item">
+          <dt>🧘 평정심</dt>
+          <dd>어떤 일이 와도 당황하지 않고 침착하게 문제를 해결하려 노력합니다.</dd>
+        </div>
+        <div class="trait-item">
+          <dt>🐢 낡음</dt>
+          <dd>새로운 것을 잘 이해하는 데 오래걸립니다.</dd>
+        </div>
+      </dl>
+    </section>
+  </div>
 </body>
 </html>

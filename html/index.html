@@ -46,11 +46,14 @@
 
         <aside>
             <h2>🌤️ 실시간 정보</h2>
-            <p>현재 위치: 광주광역시 광산구 📍</p>
 
-            <section>
+            <section class="book-section">
+                <h3>📍 현재 위치</h3>
+                <p id="current-location">확인 중... </p>
+            </section>
+
+            <section class="book-section">
                 <h3>🌤️ 실시간 세계 날씨</h3>
-                <label for="city-select">🌍 도시 선택:</label>
                 <select id="city-select">
                     <option value="none">도시를 선택하세요</option>
                     <option value="37.56,126.97">대한민국 서울 🇰🇷</option>
@@ -62,26 +65,23 @@
                 </div>
             </section>
 
-            <hr>
 
             <section>
                 <h3>🎮 자바스크립트천국</h3>
                 <div class="game-buttons">
-                    <button onclick="startGame()">업다운 게임 🚀</button>
-                    <button onclick="checkGrade()">성적 계산기 📊</button>
-                    <button onclick="showMyBag()">내 가방 보기 🎒</button>
+                    <button id="updown-btn">업다운 게임 🚀</button>
+                    <button id="grade-btn">성적 계산기 📊</button>
+                    <button id="bag-btn">내 가방 보기 🎒</button>
                 </div>
             </section>
         </aside>
     </div>
 
 
-    <footer>
-        <p>이메일 문의: reky@g.skku.edu | 추천 학습 사이트: <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">W3Schools</a></p>
-    </footer>
 
     <script src="../script/upDown.js"></script>
     <script src="../script/grade.js"></script>
     <script src="../script/bag.js"></script>
+    <script type="module" src="../script/realtimeInfo.js"></script>
 </body>
 </html>
