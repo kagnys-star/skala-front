@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <div class="container">
     <header>
         <h1>강유성 라운지 <span class="coffee" aria-hidden="true">☕<span class="steam"></span><span class="steam steam2"></span></span></h1>
         <p class="tagline">저의 프로필, 학습 내용, 여행 기록을 모아둔 Hub 페이지입니다.</p>
@@ -29,8 +30,13 @@
             <section>
                 <h3>최근 공지 및 업데이트</h3>
                 <article>
-                    <h4>[업데이트] 여행 앨범에 오사카 사진과 배경음악 추가!</h4>
-                    <p>여행 앨범 페이지에 오사카 여행 사진 3장과 배경음악을 추가했습니다. 이제 사진과 음악으로 여행을 추억할 수 있습니다.</p>
+                    <h4>[업데이트] 강유성 라운지 대규모 리뉴얼!</h4>
+                    <p>
+                        사이트 전체에 CSS Grid/Flexbox 반응형 레이아웃을 적용했습니다.<br>
+                        실시간 날씨 및 현재 위치 정보를 API로 연동했습니다.<br>
+                        업다운 게임, 성적 계산기, 가방 뽑기 등 미니게임을 추가했습니다.<br>
+                        여행 앨범에 사진 갤러리와 커스텀 오디오 플레이어를 추가했습니다.
+                    </p>
                     <p>작성일: <time datetime="2026-07-23">2026년 7월 23일</time></p>
                 </article>
             </section>
@@ -38,8 +44,8 @@
             <section>
                 <h3>📸 이달의 베스트 컷</h3>
                 <figure>
-                    <img src="../media/osaka1.jpg" width="300" height="150" alt="도톰보리">
-                    <figcaption>도톰보리의 현란한 모습</figcaption>
+                    <img src="../media/phohang_1.jpg" width="300" height="150" alt="포항 항구">
+                    <figcaption>아름다운 포항의 항구</figcaption>
                 </figure>
             </section>
         </main>
@@ -83,5 +89,6 @@
     <script src="../script/grade.js"></script>
     <script src="../script/bag.js"></script>
     <script type="module" src="../script/realtimeInfo.js"></script>
+    </div>
 </body>
 </html>

@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+  <div class="container">
   <header>
     <h1>강유성 라운지 <span class="coffee" aria-hidden="true">☕<span class="steam"></span><span class="steam steam2"></span></span></h1>
     <p class="tagline">저의 프로필, 학습 내용, 여행 기록을 모아둔 Hub 페이지입니다.</p>
@@ -25,68 +26,62 @@
   <h2>🗓️ 나의 강의 시간표</h2>
 
   <div class="table-scroll">
-  <div class="class-grid" role="table" aria-label="나의 강의 시간표">
-
-    <div class="cg-row" role="row">
-      <div class="cg-head" role="columnheader">시간</div>
-      <div class="cg-head" role="columnheader">월요일</div>
-      <div class="cg-head" role="columnheader">화요일</div>
-      <div class="cg-head" role="columnheader">수요일</div>
-      <div class="cg-head" role="columnheader">목요일</div>
-      <div class="cg-head" role="columnheader">금요일</div>
-    </div>
-
-    <div class="cg-row" role="row">
-      <div class="cg-time" role="rowheader">09:00 - 10:00</div>
-      <div class="cg-cell cg-rspan3" role="cell">데이터 분석 개요<br>기초 통계 📊</div>
-      <div class="cg-cell cg-rspan3" role="cell">LLM<br>Transformer 아키텍처 🛠️</div>
-      <div class="cg-cell cg-rspan3" role="cell">LLM<br>Transformer 아키텍처 🛠️</div>
-      <div class="cg-cell" role="cell">HTML 강의 💡</div>
-      <div class="cg-cell cg-rspan3" role="cell">자바스크립트<br>심화 실습 ⚡</div>
-    </div>
-
-    <div class="cg-row" role="row">
-      <div class="cg-time" role="rowheader">10:00 - 11:00</div>
-      <div class="cg-cell cg-rspan2" role="cell">HTML 실습 🗄️</div>
-    </div>
-
-    <div class="cg-row" role="row">
-      <div class="cg-time" role="rowheader">11:00 - 12:00</div>
-    </div>
-
-    <div class="cg-row" role="row">
-      <div class="cg-time cg-lunch" role="rowheader">12:00 - 13:00</div>
-      <div class="cg-cell cg-cspan5 cg-lunch" role="cell">🍱 점심 시간 🍱</div>
-    </div>
-
-    <div class="cg-row" role="row">
-      <div class="cg-time" role="rowheader">13:00 - 14:00</div>
-      <div class="cg-cell cg-rspan4" role="cell">데이터 분석 개요<br>기초 통계 📊</div>
-      <div class="cg-cell cg-rspan4" role="cell">LLM<br>Transformer 아키텍처 🛠️</div>
-      <div class="cg-cell cg-rspan4" role="cell">LLM<br>Transformer 아키텍처 🛠️</div>
-      <div class="cg-cell cg-rspan2" role="cell">CSS 기초 🎨</div>
-      <div class="cg-cell cg-rspan2" role="cell">개인 프로젝트 🚀</div>
-    </div>
-
-    <div class="cg-row" role="row">
-      <div class="cg-time" role="rowheader">14:00 - 15:00</div>
-    </div>
-
-    <div class="cg-row" role="row">
-      <div class="cg-time" role="rowheader">15:00 - 16:00</div>
-      <div class="cg-cell cg-rspan2" role="cell">CSS 실습 📈</div>
-      <div class="cg-cell cg-rspan2" role="cell">오픈소스<br>소프트웨어 🔓</div>
-    </div>
-
-    <div class="cg-row" role="row">
-      <div class="cg-time" role="rowheader">16:00 - 17:00</div>
-    </div>
-
-    <div class="cg-row" role="row">
-      <div class="cg-time" role="rowheader">17:00 - 18:00</div>
-      <div class="cg-cell cg-cspan5 cg-dev" role="cell">자기개발 💼</div>
-    </div>
-
+  <table class="class-grid" aria-label="나의 강의 시간표">
+    <thead>
+      <tr>
+        <th class="cg-head">시간</th>
+        <th class="cg-head">월요일</th>
+        <th class="cg-head">화요일</th>
+        <th class="cg-head">수요일</th>
+        <th class="cg-head">목요일</th>
+        <th class="cg-head">금요일</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="cg-time">09:00 - 10:00</td>
+        <td class="cg-cell cg-rspan3" rowspan="3">데이터 분석 개요<br>기초 통계 📊</td>
+        <td class="cg-cell cg-rspan3" rowspan="3">LLM<br>Transformer 아키텍처 🛠️</td>
+        <td class="cg-cell cg-rspan3" rowspan="3">LLM<br>Transformer 아키텍처 🛠️</td>
+        <td class="cg-cell">HTML 강의 💡</td>
+        <td class="cg-cell cg-rspan3" rowspan="3">자바스크립트<br>심화 실습 ⚡</td>
+      </tr>
+      <tr>
+        <td class="cg-time">10:00 - 11:00</td>
+        <td class="cg-cell cg-rspan2" rowspan="2">HTML 실습 🗄️</td>
+      </tr>
+      <tr>
+        <td class="cg-time">11:00 - 12:00</td>
+      </tr>
+      <tr>
+        <td class="cg-time cg-lunch">12:00 - 13:00</td>
+        <td class="cg-cell cg-cspan5 cg-lunch" colspan="5">🍱 점심 시간 🍱</td>
+      </tr>
+      <tr>
+        <td class="cg-time">13:00 - 14:00</td>
+        <td class="cg-cell cg-rspan4" rowspan="4">데이터 분석 개요<br>기초 통계 📊</td>
+        <td class="cg-cell cg-rspan4" rowspan="4">LLM<br>Transformer 아키텍처 🛠️</td>
+        <td class="cg-cell cg-rspan4" rowspan="4">LLM<br>Transformer 아키텍처 🛠️</td>
+        <td class="cg-cell cg-rspan2" rowspan="2">CSS 기초 🎨</td>
+        <td class="cg-cell cg-rspan2" rowspan="2">개인 프로젝트 🚀</td>
+      </tr>
+      <tr>
+        <td class="cg-time">14:00 - 15:00</td>
+      </tr>
+      <tr>
+        <td class="cg-time">15:00 - 16:00</td>
+        <td class="cg-cell cg-rspan2" rowspan="2">CSS 실습 📈</td>
+        <td class="cg-cell cg-rspan2" rowspan="2">오픈소스<br>소프트웨어 🔓</td>
+      </tr>
+      <tr>
+        <td class="cg-time">16:00 - 17:00</td>
+      </tr>
+      <tr>
+        <td class="cg-time">17:00 - 18:00</td>
+        <td class="cg-cell cg-cspan5 cg-dev" colspan="5">자기개발 💼</td>
+      </tr>
+    </tbody>
+  </table>
   </div>
   </div>
 </body>
